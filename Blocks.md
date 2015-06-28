@@ -1,6 +1,6 @@
 # Blocks
-
 ## OSAlarm
+![](http://michi.pc-logix.com/2015-06-14_02-00-59.png)
 
 Computer or Redstone controlled though right now there is no way to change the alarm sound outside of computer control.
 
@@ -17,6 +17,8 @@ Computer or Redstone controlled though right now there is no way to change the a
 
 ## RFID Reader Block
 
+![](http://michi.pc-logix.com/2015-06-14_02-00-14.png)
+
 RFID Reader Block you to read RFID Cards in a players inventory
 
 ### Methods
@@ -26,3 +28,41 @@ RFID Reader Block you to read RFID Cards in a players inventory
     This will not return the data directly it will queue a signal with the name rfidData 3 parameters will be
     returned, the playername, range to the player, and the data from the RFID Card.
     The max range is configurable in the mod's config file, though the maximum is 64 blocks even there.
+
+## Card Writer
+
+![](http://michi.pc-logix.com/2015-06-14_02-15-10.png)
+
+Card Writer, writes RFID and MagCards
+### Methods:
+    writer = OSCardWriter
+    writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
+    writer.write("Test Data", "Display", true)
+Will write "Test Data" to a card, name it "Display" and lock it     from further writing, the same method works on RFID and MagStrip cards,
+though the limit on string length is different from both, 64 characters for RFID, and 128 for MagStrip.
+the first call to write will also assign the card a UUID to help identify your cards.
+
+
+## Mag Card Reader
+
+![](http://michi.pc-logix.com/2015-06-14_02-15-34.png)
+
+Reads Mag Cards when right clicked.
+
+### Methods:
+Methods:
+This block has no methods, it only queues signals when it is clicked with a MagStrip card.
+The signal name is magData, it returns playername, data, uuid.
+
+
+## Entity Detector
+
+Entity Detector allows you to detect any entities around the block
+Methods:
+
+    rfid = components.OSEntityDetector
+    entity.scanPlayers(optional int:1-64) Returns a table of detected entities, also queues a signal for each entity found "entityDetect",
+    with name, range, x, y, z
+
+    entity.scanEntities(optional int:1-64) Returns a table of detected entities, also queues a signal for each entity found "entityDetect",
+    with name, range, x, y, z (This omits players, but can include dropped items)
