@@ -23,11 +23,12 @@ RFID Reader Block you to read RFID Cards in a players inventory
 
 ### Methods
     rfid = components.OSRFIDReader
-    rfid.scan(optional int:1-64) Scans for all players within range default is 16 blocks, if you specify an
-    integer it will scan that area, large areas can cause lag.
-    This will not return the data directly it will queue a signal with the name rfidData 3 parameters will be
-    returned, the playername, range to the player, and the data from the RFID Card.
-    The max range is configurable in the mod's config file, though the maximum is 64 blocks even there.
+    rfid.scan(optional int:1-64)
+Scans for all entites for RFIDs within range default is 16 blocks, if you specify an integer it will scan that area, large areas can cause lag.
+This will queue a signal with the name rfidData 4 parameters will be returned,
+the playername, range to the player, the data from the RFID Card, and the uuid.
+It will also return the data in a table.
+The max range is configurable in the mod's config file, though the maximum is 64 blocks even there.
 
 ## Card Writer
 
