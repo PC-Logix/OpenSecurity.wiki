@@ -22,7 +22,7 @@ Computer or Redstone controlled though right now there is no way to change the a
 RFID Reader Block you to read RFID Cards in a players inventory
 
 ### Methods
-    rfid = components.OSRFIDReader
+    rfid = component.OSRFIDReader
     rfid.scan(optional int:1-64)
 Scans for all entites for RFIDs within range default is 16 blocks, if you specify an integer it will scan that area, large areas can cause lag.
 This will queue a signal with the name rfidData 4 parameters will be returned,
@@ -36,7 +36,7 @@ The max range is configurable in the mod's config file, though the maximum is 64
 
 Card Writer, writes RFID and MagCards
 ### Methods:
-    writer = OSCardWriter
+    writer = component.OSCardWriter
     writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
     writer.write("Test Data", "Display", true)
 Will write "Test Data" to a card, name it "Display" and lock it     from further writing, the same method works on RFID and MagStrip cards,
@@ -61,7 +61,7 @@ The signal name is magData, it returns playername, data, uuid.
 Entity Detector allows you to detect any entities around the block
 Methods:
 
-    rfid = components.OSEntityDetector
+    entity = component.OSEntityDetector
     entity.scanPlayers(optional int:1-64) Returns a table of detected entities, also queues a signal for each entity found "entityDetect",
     with name, range, x, y, z
 
