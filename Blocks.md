@@ -34,7 +34,7 @@ The max range is configurable in the mod's config file, though the maximum is 64
 
 ![](http://michi.pc-logix.com/2015-06-14_02-15-10.png)
 
-Card Writer, writes RFID and MagCards
+Card Writer, writes RFID, MagCards and EEPROMs.
 ### Methods:
     writer = component.OSCardWriter
     writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
