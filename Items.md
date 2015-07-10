@@ -14,6 +14,20 @@ If you specify an integer it will scan that area, large areas can cause lag.
 This will queue a signal with the name rfidData 4 parameters will be returned,: uuid, playerName, distance, data.
 It will also return the data in a table.
 The max range is configurable in the mod's config file, though the maximum is 64 blocks even there.
+Example Program:
+
+    output = component.os_rfidReader.scan(10)
+    for k, v in pairs(output[1]) do
+      print(k, v)
+    end
+It would return:
+    uuid    (uuid)
+    data    (data)
+    player  (player)
+    range   (range)
+
+
+
 
 ## RFID Card
 
