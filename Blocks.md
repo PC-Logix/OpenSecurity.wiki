@@ -79,3 +79,22 @@ Methods:
 
     entity.scanEntities(optional int:1-64) Returns a table of detected entities, also queues a signal for each entity found "entityDetect",
     with name, range, x, y, z (This omits players, but can include dropped items)
+
+## Door Controller
+
+![](http://puu.sh/iTKTA/ac21673e3c.png)
+
+Door Controller allows you to operate Security Doors. Can only be broken by a person in Creative or the person who placed it.
+
+### Methods
+
+    doorcontroller = component.os_door
+    
+    doorcontroller.toggle() Opens or Closes the Door
+    doorcontroller.isOpen() Returns True if the door is open, False if it is closed
+
+##Security Door
+
+![](http://puu.sh/iTLd9/aeb1a85ce4.png)
+
+Door that can only be operated using the Door Controller. Can only be broken by a person in Creative or the person who placed it.
