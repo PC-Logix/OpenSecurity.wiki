@@ -8,7 +8,7 @@ RFID Reader Card for Tablets or Computers allows you to read RFID Cards in a pla
 
 ### Methods:
 
-    rfid = components.OSRFIDReader
+    rfid = components.os_rfidreader
     rfid.scan(optional int:1-64) Scans for all entites for RFIDs within range default is 16 blocks
 If you specify an integer it will scan that area, large areas can cause lag.
 This will queue a signal with the name rfidData 4 parameters will be returned,: uuid, playerName, distance, data.
