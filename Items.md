@@ -32,13 +32,13 @@ It would return:
 
 ## RFID Card
 
-![](http://michi.pc-logix.com/2015-06-14_02-14-04.png)
+![](http://michi.pc-logix.com/2015-07-11_20-29-36.png)
 
 RFID Card, can hold up to 64 characters of data, can be locked in the Card Writer to disallow rewriting
 
 ## Mag Card
 
-![](http://michi.pc-logix.com/2015-06-14_02-14-40.png)
+![](http://michi.pc-logix.com/2015-07-11_20-29-09.png)
 
 MagStrip Card can hold up to 128 characters of data, can be locked in the Card Writer to disallow rewriting
 
