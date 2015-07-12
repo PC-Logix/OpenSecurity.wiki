@@ -1,6 +1,6 @@
 # Blocks
 ## OSAlarm
-![](http://michi.pc-logix.com/2015-06-14_02-00-59.png)
+![](http://michi.pc-logix.com/2015-07-11_20-19-38.png)
 
 Computer or Redstone controlled though right now there is no way to change the alarm sound outside of computer control.
 
@@ -17,7 +17,7 @@ Computer or Redstone controlled though right now there is no way to change the a
 
 ## RFID Reader Block
 
-![](http://michi.pc-logix.com/2015-06-14_02-00-14.png)
+![](http://michi.pc-logix.com/2015-07-11_20-19-07.png)
 
 RFID Reader Block you to read RFID Cards in a players inventory
 
@@ -44,7 +44,7 @@ It would return:
 
 ## Card Writer
 
-![](http://michi.pc-logix.com/2015-06-14_02-15-10.png)
+![](http://michi.pc-logix.com/2015-07-11_20-19-22.png)
 
 Card Writer, writes RFID, MagCards and EEPROMs.
 ### Methods:
@@ -58,7 +58,7 @@ the first call to write will also assign the card a UUID to help identify your c
 
 ## Mag Card Reader
 
-![](http://michi.pc-logix.com/2015-06-14_02-15-34.png)
+![](http://michi.pc-logix.com/2015-07-11_20-18-52.png)
 
 Reads Mag Cards when right clicked.
 
@@ -82,7 +82,7 @@ Methods:
 
 ## Door Controller
 
-![](http://puu.sh/iTKTA/ac21673e3c.png)
+![](http://michi.pc-logix.com/2015-07-11_20-20-11.png)
 
 Door Controller allows you to operate Security Doors. Can only be broken by a person in Creative or the person who placed it.
 
@@ -95,16 +95,36 @@ Door Controller allows you to operate Security Doors. Can only be broken by a pe
 
 ## Security Door
 
-![](http://puu.sh/iTLd9/aeb1a85ce4.png)
+![](http://michi.pc-logix.com/2015-07-11_20-23-23.png)
 
 Door that can only be operated using the Door Controller. Can only be broken by a person in Creative or the person who placed it.
 
 ## Data Block
 
-![](http://puu.sh/iTM2S/691b0e0737.png)
+![](http://michi.pc-logix.com/2015-07-11_20-20-43.png)
 
 Provides the functionality of a Data Card, but in block form.
 
 ###Methods
 
 The methods are available on the OpenComputers Wiki: http://ocdoc.cil.li/component:data
+
+## Switchable Hub
+
+![](http://michi.pc-logix.com/2015-07-11_20-21-03.png)
+
+Allows you to disconnect network segments via computer control
+
+### Methods
+
+    hub = component.os_switchablehub
+    
+    hub.setSide(int: side, boolean: enabled)
+    hub.setSide(sides.left, true)
+Will set the left side to allow connections.
+
+## KVM Switch
+
+![](http://michi.pc-logix.com/2015-07-11_20-21-22.png)
+
+Allows you to switch inputs to a single output, useful for multiple computers connected to the same monitor/keyboard.
