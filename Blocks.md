@@ -65,7 +65,7 @@ Reads Mag Cards when right clicked.
 ### Methods:
 Methods:
 This block has no methods, it only queues signals when it is clicked with a MagStrip card.
-The signal name is magData, it returns UUID, playerName, and Data.
+The signal name is magData, it returns playerName, data, UUID, locked.
 
 
 ## Entity Detector
