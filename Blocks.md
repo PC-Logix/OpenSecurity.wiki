@@ -64,7 +64,8 @@ Reads Mag Cards when right clicked.
 
 ### Methods:
 Methods:
-This block has no methods, it only queues signals when it is clicked with a MagStrip card.
+setEventName(string eventName) Sets the event name returned when you click it with a card, default is magData
+This block queues signals when it is clicked with a MagStrip card.
 The signal name is magData, it returns playerName, data, UUID, locked.
 
 
@@ -128,3 +129,25 @@ Will set the left side to allow connections.
 ![](http://michi.pc-logix.com/2015-07-11_20-21-22.png)
 
 Allows you to switch inputs to a single output, useful for multiple computers connected to the same monitor/keyboard.
+
+## Keypad
+
+A Keypad with buttons you can press to raise events to attached computers
+
+### Methods
+    keypad = component.os_keypad
+    keypad.setEventName("eventName") Sets the event name returned when you press a button, default is keypad
+This block queues an event when a button is pressed, the format is keypad buttonID eg: keypad 1, or keypad *
+
+
+## Energy Turret
+
+A energy turret, uses OC Energy to fire energy beams at targets!
+
+### Methods
+    turret = component.os_energyturret
+    turret.moveTo(int, int) Valid ranges: (0-360), (-45,90) Moves the turret's aim to the provided coords and tries to use shortest rotation to move to them as quick as possible.
+    turret.isOnPoint() returns true if the turret has finished moving to it's target, false if not
+    turret.fire() returns true if fired, or nil, error if it was unable to fire, not enough energy, or gun hasn't cooled down
+
+The Energy Turret also has upgrade slots in it's GUI you can upgrade it's Damage, Movement speed, Cooldown time, and Energy Usage.
