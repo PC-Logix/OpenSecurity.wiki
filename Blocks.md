@@ -153,7 +153,7 @@ A Keypad with buttons you can press to raise events to attached computers
     keypad = component.os_keypad
     keypad.setEventName("eventName") --Sets the event name returned when you press a button, default is keypad
     keypad.setDisplay("displayText", optional int:textColor) --textColor is a minecraft color code
-    
+    --Creating custom button labels and colors (optional)
     customButtons = {"1", "2", "3", "4", "5", "6", "7", "8", "9", "*", "0", "#"} --This is the default order, change any of them to change the button label in that place.
     customButtonColor = {"1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1") --This works the same as button labels, but it takes a color code to color the button label in that position.
     keypad.setDisplay("displayText", textColor, customButtons, customButtonColor)
