@@ -55,6 +55,21 @@ Will write "Test Data" to a card, name it "Display" and lock it     from further
 though the limit on string length is different from both, 64 characters for RFID, and 128 for MagStrip.
 the first call to write will also assign the card a UUID to help identify your cards.
 
+### Events:
+
+```
+event, address = event.pull("cardInsert")
+```
+
+The cardInsert event is triggered when a rfid or mag card is inserted. 
+
+```
+event, address = event.pull("cardRemove")
+```
+
+The cardRemove event is triggered when you remove the card.
+
+event is the event name, address is the card writer address
 
 ## Mag Card Reader
 
