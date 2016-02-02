@@ -147,7 +147,7 @@ Allows you to switch inputs to a single output, useful for multiple computers co
 
 ## Keypad
 
-![](http://i.imgur.com/L4efUWQ.png)
+![](http://i.imgur.com/EAwi68B.png)
 
 A Keypad with buttons you can press to raise events to attached computers
 
