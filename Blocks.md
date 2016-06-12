@@ -31,7 +31,7 @@ The max range is configurable in the mod's config file, though the maximum is 64
 
 ### Example Program:
 
-    output = component.os_rfidReader.scan(10)
+    output = component.os_rfidreader.scan(10)
     for k, v in pairs(output[1]) do
       print(k, v)
     end
