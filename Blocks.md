@@ -36,11 +36,11 @@ The max range is configurable in the mod's config file, though the maximum is 64
       print(k, v)
     end
 It would return:
-
-    uuid    (uuid)
-    data    (data)
-    player  (player)
-    range   (range)
+    name
+    range
+    data
+    uuid
+    locked
 
 ## Card Writer
 
