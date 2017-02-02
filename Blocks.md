@@ -158,7 +158,7 @@ A Keypad with buttons you can press to raise events to attached computers
     
     --Custom button labels and colors
     customButtons = {"1", "2", "3", "4", "5", "6", "7", "8", "9", "*", "0", "#"} --This is the default order, change any of them to change the button label in that place.
-    customButtonColor = {"1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1"} --This works the same as button labels, but it takes a color code to color the button label in that position.
+    customButtonColor = {1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1} --This works the same as button labels, but it takes a color code to color the button label in that position.
     keypad.setKey(customButtons, customButtonColor)
 
 ### Events:
