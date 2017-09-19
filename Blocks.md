@@ -103,7 +103,7 @@ Methods:
 Door Controller allows you to operate Security Doors. Can only be broken by a person in Creative or the person who placed it.
 
 ### Methods
-
+    NOTE: in 1.10+ the door controller component is renamed to os_doorcontroller
     doorcontroller = component.os_door
     
     doorcontroller.toggle() Opens or Closes the Door
