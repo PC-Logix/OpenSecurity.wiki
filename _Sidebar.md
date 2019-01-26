@@ -25,7 +25,7 @@
 * [Energy Upgrade](UpgradeEnergy)
 * [Magnetic Card](MagneticCard)
 * [Movement Upgrade](UpgradeMovement)
-* [NanoDNA](NanoDNA) (1.12.2)
+* [NanoDNA](NanoDNA)
 * [RFID Card](RFID_Card)
 * [RFID Reader Card](RFID_ReaderCard)
 #
