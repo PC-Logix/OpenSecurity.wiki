@@ -1,5 +1,10 @@
-Welcome to the OpenSecurity wiki!
+# OpenSecurity Wiki
 
-[Blocks](https://github.com/PC-Logix/OpenSecurity/wiki/Blocks)
+[[CurseForge / Downloads]](https://minecraft.curseforge.com/projects/opensecurity)
 
-[Items](https://github.com/PC-Logix/OpenSecurity/wiki/Items)
+[[OpenComputers Forum Discussion]](https://oc.cil.li/index.php?/topic/606-opensecurity-17101102/)
+
+## about
+Minecraft Mod that adds various security related blocks which work with OpenComputers
+
+* OpenComputers Mod is required
