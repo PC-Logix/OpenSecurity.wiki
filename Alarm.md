@@ -1,0 +1,17 @@
+## Alarm
+![](https://i.imgur.com/1ngXis1.png)
+
+Computer or Redstone controlled though right now there is no way to change the alarm sound outside of computer control.
+
+Can be used as Upgrade for Drones/Microcontrollers/Robots/Tablets
+
+### Methods
+    alarm = component.os_alarm
+
+    alarm.setAlarm("klaxon2") Allows you to change the alarm played, 
+    the default config is klaxon1 and klaxon2 and the default sound is klaxon1
+
+    alarm.setRange(15-150) Sets the range in blocks from the alarm block, allowed range is 15 - 150
+    alarm.activate() It.. activates the alarm.
+    alarm.listSounds() returns a table of configured alarms.
+    alarm.deactivate() It.. deactivates the alarm.
