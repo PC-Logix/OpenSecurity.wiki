@@ -1,0 +1,29 @@
+## Card Writer
+
+![](https://i.imgur.com/5Rmq5nh.png)
+
+Card Writer, writes RFID, MagCards and EEPROMs.
+### Methods
+    writer = component.os_cardwriter
+    writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
+    writer.write("Test Data", "Display", true)
+
+Will write "Test Data" to a card, name it "Display" and lock it     from further writing, the same method works on RFID and MagStrip cards,
+though the limit on string length is different from both, 64 characters for [RFID Cards](RFID_Card), and 128 for [Magnetic Cards](MagneticCard).
+the first call to write will also assign the card a UUID to help identify your cards.
+
+### Events
+
+```
+event, address = event.pull("cardInsert")
+```
+
+The cardInsert event is triggered when a [RFID Card](RFID_Card) or [Magnetic Card](MagneticCard) is inserted. 
+
+```
+event, address = event.pull("cardRemove")
+```
+
+The cardRemove event is triggered when you remove the card.
+
+event is the event name, address is the card writer address
