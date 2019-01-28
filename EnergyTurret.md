@@ -15,7 +15,7 @@ A energy turret, uses OC Energy to fire energy beams at targets!
     turret.getShaftLength() Returns the shaft length.
     turret.moveToRadians(int, int) Moves the turret in radians instead of degrees.
     turret.moveTo(int, int) Valid ranges: (0-360), (-45,90) Moves the turret's aim to the provided coords and tries to use shortest rotation to move to them as quick as possible.
-    turret.isOnPoint() returns true if the turret has finished moving to it's target, false if not
+    turret.isOnTarget() returns true if the turret has finished moving to it's target, false if not
     turret.fire() returns true if fired, or false, error if it was unable to fire, not enough energy, or gun hasn't cooled down
 
 The Energy Turret also has upgrade slots in it's GUI you can upgrade it's [Damage](UpgradeDamage), [Movement Speed](UpgradeMovement), [Cooldown](UpgradeCooldown) time, and [Energy](UpgradeEnergy) Usage.
