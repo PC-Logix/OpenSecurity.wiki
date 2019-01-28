@@ -5,6 +5,11 @@
 A energy turret, which uses OC Energy to fire energy beams at targets! <br>
 Be careful, it can also hit you or any other player.
 
+In order to create it you need:
+* 4 _Iron Ingot_
+* 4 _Microchip (Tier 2)_
+* 1 _Diamond_
+
 ### Methods
 
 ```lua
