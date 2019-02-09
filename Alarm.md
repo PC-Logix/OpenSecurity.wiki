@@ -5,6 +5,8 @@ Computer or Redstone controlled though right now there is no way to change the a
 
 Can be used as Upgrade for Drones/Microcontrollers/Robots/Tablets
 
+custom sounds can be placed in `minecraft/mods/OpenSecurity/assets/opensecurity/sounds/alarms` if you play on a server they have to exist on server and all clients to be played correct
+
 ### Methods
     alarm = component.os_alarm
 
