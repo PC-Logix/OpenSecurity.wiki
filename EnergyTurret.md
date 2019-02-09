@@ -10,6 +10,8 @@ In order to create it you need:
 * 4 _Microchip (Tier 2)_
 * 1 _Diamond_
 
+The Energy Turret also has upgrade slots in it's GUI you can upgrade it's [Damage](UpgradeDamage), [Movement Speed](UpgradeMovement), [Cooldown](UpgradeCooldown) time, and [Energy](UpgradeEnergy) Usage.
+
 ### Methods
 
 ```lua
@@ -92,5 +94,3 @@ end
 
 turret.powerOff()
 ```
-
-The Energy Turret also has upgrade slots in it's GUI you can upgrade it's [Damage](UpgradeDamage), [Movement Speed](UpgradeMovement), [Cooldown](UpgradeCooldown) time, and [Energy](UpgradeEnergy) Usage.
