@@ -14,4 +14,6 @@ can be controlled with [Rolldoor Controller](RolldoorController)
 ### notes
 rolldoor main block can be camouflaged by rightclicking it with a valid solid block
 
+color of the rolldoor can be changed by rightclicking the controller with dye
+
 vertical height and horizontal length are limited to 16 blocks.
