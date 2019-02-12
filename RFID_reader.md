@@ -9,7 +9,8 @@ Can be used as Upgrade for Drones/Microcontrollers/Robots/Tablets
 ### Methods:
 ```lua
 rfid = components.os_rfidreader
-rfid.scan(optional int:1-64) -- Scans for all entites for RFIDs within range default is 16 blocks
+-- Scans for all entites for RFIDs within range default is 16 blocks
+rfid.scan(optional int:1-64) 
 ```
 If you specify an integer it will scan that area, large areas can cause lag.
 This will queue a signal with the name rfidData 4 parameters will be returned,: uuid, playerName, distance, data.
