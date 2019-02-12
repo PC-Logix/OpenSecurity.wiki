@@ -44,7 +44,7 @@ reset(int:x, int:y, int:z):boolean -- removes a fog block from the world
 
 NanoDNA is put back to the NanoFog Terminal Inventory when enough energy and inventory space are available, otherwise they will drop into the world (with full inventory and enough energy the fog will still return but drop at the terminal location)
 
-´``lua
+```lua
 resetAll():boolean -- removes all fog blocks assigned to this terminal from the world
 ```
 
