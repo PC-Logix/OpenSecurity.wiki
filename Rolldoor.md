@@ -11,4 +11,6 @@ Recipe:
 can be controlled with [Rolldoor Controller](RolldoorController)
 
 ### notes
+rolldoor main block can be camouflaged when rightclicked with a valid solid block
+
 vertical height and horizontal length are limited to 16 blocks.
