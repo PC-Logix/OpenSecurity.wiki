@@ -49,15 +49,15 @@ resetAll():boolean -- removes all fog blocks assigned to this terminal from the 
 ```
 
 ### fog block config
-´``lua
+```lua
 setShield(int:x, int:y, int:z):boolean 
 -- sets a block to shield mode (walkthrough possible for anyone)
 ```
-´``lua
+```lua
 setSolid(int:x, int:y, int:z):boolean
 -- sets a block to solid mode (walkthroug only possible for entities on the pass filter)
 ```
-´``lua
+```lua
 setKnockback(int:x, int:y, int:z, int:power):boolean -- valid values for power [0, 1, 2]
 -- sets the power for knockback of entities that aren't allowed to pass the fog
 ```
@@ -74,29 +74,21 @@ get(int:x, int:y, int:z):string -- tells you if a block is air/nanofog or anythi
 ```
 
 ### filter methods
-
-`setFilter(int:x, int:y, int:z, String:type/class, boolean:allowPass, boolean:damageEntity, String:name):boolean`
-
-sets/removes a filter for the specified entity type/class, all entities of the defined type will be filtered when no name argument is specified.
-
-
-* types: player, hostile, animal, item, all
-
-
-
-
-`getFilterPass(int:x, int:y, int:z):array`
-
-returns the pass filter list for the defined block
-
-
-
-`getFilterDamage(int:x, int:y, int:z):array`
-
-returns the damage filter list for the defined block
-
-
-
-`getEntityClassNames():array`
-
-returns a list of entity class names that can be used in the filter
+```lua
+setFilter(int:x, int:y, int:z, String:type/class, boolean:allowPass, boolean:damageEntity, String:name):boolean
+-- sets/removes a filter for the specified entity type/class
+-- all entities of the defined type will be filtered when no name argument is specified.
+-- types: player, hostile, animal, item, all
+```
+```lua
+getFilterPass(int:x, int:y, int:z):array
+-- returns the pass filter list for the defined block
+```
+```lua
+getFilterDamage(int:x, int:y, int:z):array
+-- returns the damage filter list for the defined block
+```
+```lua
+getEntityClassNames():array
+-- returns a list of entity class names that can be used in the filter
+```
