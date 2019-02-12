@@ -11,8 +11,10 @@ Can be used as Upgrade for Drones/Microcontrollers/Robots/Tablets
 entity = component.os_entdetector
 
 entity.scanPlayers(optional int:1-64) 
--- Returns a table of detected entities, also queues a signal for each entity found "entityDetect", with name, range, x, y, z
+-- Returns a table of detected entities, also queues a signal for each entity found
+-- "entityDetect", with name, range, x, y, z
 
 entity.scanEntities(optional int:1-64) 
--- Returns a table of detected entities, also queues a signal for each entity found "entityDetect", with name, range, x, y, z (This omits players, but can include dropped items)
+-- Returns a table of detected entities, also queues a signal for each entity found
+-- "entityDetect", with name, range, x, y, z (This omits players, but can include dropped items)
 ```
