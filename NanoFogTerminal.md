@@ -1,5 +1,3 @@
-Testbuild => [[Download]](https://github.com/ben-mkiv/OpenSecurity/releases/nanofog)
-
 # NanoFog
 NanoFog is a shield system that can be setup from OpenComputers and configured to your desires
 
