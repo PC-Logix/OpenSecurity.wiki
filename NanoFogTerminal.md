@@ -70,7 +70,8 @@ getMaterial():integer
 -- returns the current material input (the output is not reported)
 ```
 ```lua
-get(int:x, int:y, int:z):string -- tells you if a block is air/nanofog or anything else
+get(int:x, int:y, int:z):string 
+-- tells you if a block is air/nanofog or anything else
 ```
 
 ### filter methods
