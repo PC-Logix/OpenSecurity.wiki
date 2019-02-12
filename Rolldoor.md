@@ -11,4 +11,4 @@ Recipe:
 can be controlled with [Rolldoor Controller](RolldoorController)
 
 ### notes
-maximum height of each element and maximum length of a structure is 16 blocks.
+vertical height and horizontal length are limited to 16 blocks.
