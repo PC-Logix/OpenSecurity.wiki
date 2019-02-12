@@ -9,13 +9,15 @@ Door Controllers can be camouflaged by right-clicking them with a solid block.
 Can be used as Upgrade for Microcontrollers
 
 ### Methods
-    doorcontroller = component.os_doorcontroller
+```lua
+doorcontroller = component.os_doorcontroller
     
-    doorcontroller.toggle(String:password) Opens or Closes the Door
-    doorcontroller.isOpen()
-    doorcontroller.open(String:password) 
-    doorcontroller.close(String:password) 
-    doorcontroller.setPassword(String:oldPassword, String:newPassword) 
-    doorcontroller.removePassword(String:password) 
+doorcontroller.toggle(String:password) -- Opens or Closes the Door
+doorcontroller.isOpen()
+doorcontroller.open(String:password) 
+doorcontroller.close(String:password) 
+doorcontroller.setPassword(String:oldPassword, String:newPassword) 
+doorcontroller.removePassword(String:password) 
+```
 
 the methods return an array which contains the return value of each connected door
