@@ -4,9 +4,11 @@
 
 Card Writer, writes RFID, MagCards and EEPROMs.
 ### Methods
-    writer = component.os_cardwriter
-    writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
-    writer.write("Test Data", "Display", true)
+```lua
+writer = component.os_cardwriter
+writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
+writer.write("Test Data", "Display", true)
+```
 
 Will write "Test Data" to a card, name it "Display" and lock it     from further writing, the same method works on RFID and MagStrip cards,
 though the limit on string length is different from both, 64 characters for [RFID Cards](RFID_Card), and 128 for [Magnetic Cards](MagneticCard).
