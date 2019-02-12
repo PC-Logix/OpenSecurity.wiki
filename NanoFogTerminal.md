@@ -39,7 +39,8 @@ setArea(int:x1, int:y1, int:z1, int:x2, int:y2, int:z2, String:blockName, int:bl
 -- sets fog in the defined area, usage like `set` method
 ```
 ```lua
-reset(int:x, int:y, int:z):boolean -- removes a fog block from the world
+reset(int:x, int:y, int:z):boolean 
+-- removes a fog block from the world
 ```
 
 NanoDNA is put back to the NanoFog Terminal Inventory when enough energy and inventory space are available, otherwise they will drop into the world (with full inventory and enough energy the fog will still return but drop at the terminal location)
