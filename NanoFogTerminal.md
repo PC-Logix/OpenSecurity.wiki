@@ -57,15 +57,18 @@ setShield(int:x, int:y, int:z):boolean
 ```
 ```lua
 setSolid(int:x, int:y, int:z):boolean
--- sets a block to solid mode (walkthroug only possible for entities on the pass filter)
+-- sets a block to solid mode 
+-- walkthroug only possible for entities on the pass filter
 ```
 ```lua
-setKnockback(int:x, int:y, int:z, int:power):boolean -- valid values for power [0, 1, 2]
+setKnockback(int:x, int:y, int:z, int:power):boolean 
 -- sets the power for knockback of entities that aren't allowed to pass the fog
+-- valid values for power [0, 1, 2]
 ```
 ```lua
-setDamage(int:x, int:y, int:z, int:power):boolean -- valid values for damage [0 - 5]
+setDamage(int:x, int:y, int:z, int:power):boolean 
 -- sets the amount of damage dealt to entities on the damage filter
+-- valid values for damage [0 - 5]
 ```
 ```lua
 getMaterial():integer
