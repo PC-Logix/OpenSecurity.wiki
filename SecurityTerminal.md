@@ -14,10 +14,30 @@ addUser(String:Password, String:Username):boolean
 -- adds the Minecraft User as an allowed user.
 ```
 ```lua
-delUser(String:Username):boolean -- removes the Minecraft User as an allowed user.
-setPassword(String:password):boolean -- sets the block password, required to enable/disable and other actions
-toggleParticle():boolean -- switches particles to show the corners of the protected area
-setRange(Int:range):boolean -- sets the range of the protction area 8*range max 4 min 1, increasing range increases energy cost.
-enable(String:password):boolean -- enables the block, requires the correct password
-disable(String:password):boolean -- disables the block, requires the correct password
-getAllowedUsers(String:password):boolean -- returns a comma delimited string of current allowed users.
+delUser(String:Username):boolean 
+-- removes the Minecraft User as an allowed user.
+```
+```lua
+setPassword(String:password):boolean 
+-- sets the block password, required to enable/disable and other actions
+```
+```lua
+toggleParticle():boolean 
+-- switches particles to show the corners of the protected area
+```
+```lua
+setRange(Int:range):boolean 
+-- sets the range of the protction area 8*range max 4 min 1, increasing range increases energy cost.
+```
+```lua
+enable(String:password):boolean 
+-- enables the block, requires the correct password
+```
+```lua
+disable(String:password):boolean 
+-- disables the block, requires the correct password
+```
+```lua
+getAllowedUsers(String:password):boolean 
+-- returns a comma delimited string of current allowed users.
+```
