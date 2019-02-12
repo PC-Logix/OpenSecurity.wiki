@@ -6,8 +6,13 @@ allows you to protect the blocks in an area from getting mined by unauthorized u
 
 ### Methods
 ```lua
-isEnabled():boolean -- returns the status of the block
-addUser(String:Password, String:Username):boolean -- adds the Minecraft User as an allowed user.
+isEnabled():boolean
+-- returns the status of the block```
+```lua
+addUser(String:Password, String:Username):boolean
+-- adds the Minecraft User as an allowed user.
+```
+```lua
 delUser(String:Username):boolean -- removes the Minecraft User as an allowed user.
 setPassword(String:password):boolean -- sets the block password, required to enable/disable and other actions
 toggleParticle():boolean -- switches particles to show the corners of the protected area
