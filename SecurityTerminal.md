@@ -26,8 +26,9 @@ toggleParticle():boolean
 -- switches particles to show the corners of the protected area
 ```
 ```lua
-setRange(Int:range):boolean 
--- sets the range of the protction area 8*range max 4 min 1, increasing range increases energy cost.
+setRange(Int:range):boolean -- valid values [1 - 4]
+-- sets the range of the protction area 8*range 
+-- increasing range increases energy cost.
 ```
 ```lua
 enable(String:password):boolean 
