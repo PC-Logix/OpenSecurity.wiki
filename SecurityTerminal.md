@@ -7,7 +7,8 @@ allows you to protect the blocks in an area from getting mined by unauthorized u
 ### Methods
 ```lua
 isEnabled():boolean
--- returns the status of the block```
+-- returns the status of the block
+```
 ```lua
 addUser(String:Password, String:Username):boolean
 -- adds the Minecraft User as an allowed user.
