@@ -12,6 +12,8 @@
 * [Magnetic Card Reader](MagneticCardReader)
 * [NanoFog Terminal](NanoFogTerminal)
 * [RFID Reader](RFID_reader)
+* [Rolldoor](Rolldoor)
+* [Rolldoor Controller](RolldoorController)
 * [Security Terminal](SecurityTerminal)
 * [Security Doors](SecurityDoors)
 #
