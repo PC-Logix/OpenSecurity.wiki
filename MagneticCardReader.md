@@ -6,8 +6,8 @@ Reads [Magnetic Cards](MagneticCard) when right clicked.
 
 ### Methods
 ```lua
-setEventName(string eventName) 
 -- Sets the event name returned when you click it with a card, default is magData
+setEventName(string eventName) 
 ```
 
 This block queues signals when it is clicked with a [Magnetic Cards](MagneticCard).
