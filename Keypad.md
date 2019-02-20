@@ -23,7 +23,9 @@ keypad.setKey(customButtons, customButtonColor)
 
 ### Events
     
-```
-event, address, button, button_label = event.pull("keypad")
+```lua
+event = require("event")
+eventName, address, button, button_label = event.pull("keypad")
+print("key pressed: " .. button)
 ```
 Button is the button id, button_label is the current button label.
