@@ -7,7 +7,8 @@ Card Writer, writes RFID, MagCards and EEPROMs.
 ```lua
 writer = component.os_cardwriter
 writer.write(string: Data, string: DisplayName, Optional Boolean:locked)
-writer.write("Test Data", "Display", true)
+writer.write("Test Data", "Display", true) -- writes data to an magnetic/rfid card
+writer.flash(String:data, String:title, Boolean:writelock) -- flashes data to an eeprom
 ```
 
 Will write "Test Data" to a card, name it "Display" and lock it     from further writing, the same method works on RFID and MagStrip cards,
