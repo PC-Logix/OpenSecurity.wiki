@@ -8,7 +8,7 @@ Can be used as Upgrade for Drones/Microcontrollers/Robots/Tablets
 
 ### Methods:
 ```lua
-rfid = components.os_rfidreader
+rfid = component.os_rfidreader
 
 -- Scans for all entites for RFIDs within range default is 16 blocks
 rfid.scan(optional int:1-64) 
