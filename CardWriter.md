@@ -32,5 +32,5 @@ The cardRemove event is triggered when you remove the card.
 event is the event name, address is the card writer address
 
 # Binary Data
-If you want to write binary data (eg. encryption keys) to a MagCard you have to encode it to a String when writing it, and convert it back after reading. 
+If you want to write binary data (eg. encryption keys) to a Magnetic/RFID Card you have to encode it to a String before writing it, and convert it back after reading. 
 This can be done with a OpenComputers Data Card and the [encode64/decode64](https://ocdoc.cil.li/component:data) methods.
