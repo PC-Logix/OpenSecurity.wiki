@@ -24,7 +24,7 @@ Animation and Resolution for NanoFog can be disabled in the mod configuration.
 
 ## Methods
 ```lua
-nanofog_terminal = component.os_nanofog_terminal
+nanofog_terminal = require("component").os_nanofog_terminal
 ```
 
 ```lua
