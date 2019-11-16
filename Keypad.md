@@ -6,7 +6,7 @@ A Keypad with buttons you can press to raise events to attached computers
 
 ### Methods
 ```lua
-keypad = component.os_keypad
+keypad = require("component").os_keypad
 keypad.setEventName("eventName") -- Sets the event name returned when you press a button, default is keypad
 keypad.setDisplay("displayText", optional int:textColor) -- textColor is a minecraft color code
     
