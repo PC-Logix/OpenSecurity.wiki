@@ -15,7 +15,7 @@ The Energy Turret also has upgrade slots in it's GUI you can upgrade it's [Damag
 ### Methods
 
 ```lua
-turret = component.os_energyturret
+turret = require("component").os_energyturret
 
 -- Turns the turret on, it needs to be powered before you can call any other command.
 turret.powerOn()
