@@ -9,7 +9,7 @@ custom sounds can be placed in `minecraft/mods/OpenSecurity/assets/opensecurity/
 
 ### Methods
 ```lua
-alarm = component.os_alarm
+alarm = require("component").os_alarm
 
 alarm.setAlarm("klaxon2") -- Allows you to change the alarm played, 
 --the default config is klaxon1 and klaxon2 and the default sound is klaxon1
