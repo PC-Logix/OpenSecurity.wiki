@@ -8,7 +8,7 @@ Can be used as Upgrade for Drones/Microcontrollers/Robots/Tablets
 
 ### Methods
 ```lua
-entity = component.os_entdetector
+entity = require("component").os_entdetector
 
 -- Returns a table of detected entities, also queues a signal for each entity found
 -- "entityDetect", with name, range, x, y, z
