@@ -27,7 +27,7 @@ toggleParticle():boolean
 ```
 ```lua
 setRange(Int:range):boolean -- valid values [1 - 4]
--- sets the range of the protction area 8*range 
+-- sets the range of the protction area (range * 8 Blocks)
 -- increasing range increases energy cost.
 ```
 ```lua
