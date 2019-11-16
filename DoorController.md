@@ -10,7 +10,7 @@ Can be used as Upgrade for Microcontrollers
 
 ### Methods
 ```lua
-doorcontroller = component.os_doorcontroller
+doorcontroller = require("component").os_doorcontroller
     
 doorcontroller.toggle(String:password) -- Opens or Closes the Door
 doorcontroller.isOpen()
