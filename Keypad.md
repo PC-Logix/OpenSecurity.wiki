@@ -10,6 +10,10 @@ keypad = require("component").os_keypad
 keypad.setEventName("eventName") -- Sets the event name returned when you press a button, default is keypad
 keypad.setDisplay("displayText", optional int:textColor) -- textColor is a minecraft color code
     
+keypad.setVolume(0.5); -- sets the keypad beep volume (expects double numbers as input)
+keypad.getVolume(); -- returns the current volume of the keypad beep
+
+
 -- Custom button labels and colors
 
 -- This is the default order, change any of them to change the button label in that place.
