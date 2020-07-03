@@ -1,5 +1,7 @@
 # Rolldoor Controller
 
+[YouTube Video which shows how to setup a rolldoor](https://www.youtube.com/watch?v=ab-SApBGlY4)
+
 ![](https://i.imgur.com/Yz8te4J.png)
 
 Recipe:
