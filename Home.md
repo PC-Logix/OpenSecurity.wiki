@@ -1,6 +1,6 @@
 # OpenSecurity Wiki
 
-1.7.10 and 1.10.2 aren't maintained anymore, so be aware that some features are 1.12.2 exclusive. 
+1.7.10 and 1.10.2 aren't maintained anymore, so be aware that some features are only present in 1.12.2 version. 
 
 [![Wiki](http://img.shields.io/badge/wiki--blue.svg)](https://github.com/PC-Logix/OpenSecurity/wiki)
 [![Discuss](http://img.shields.io/badge/openComputer%20forum--red.svg)](https://oc.cil.li/index.php?/topic/606-opensecurity-17101102/)
