@@ -11,8 +11,17 @@ setEventName(string eventName)
 ```
 
 This block queues signals when it is clicked with a [Magnetic Cards](MagneticCard).
-The signal name is magData, it returns playerName, data, UUID, locked.
 
+The event parameters are 
+```lua
+eventName    -- defaults to magData, can be changed
+address      -- address of the magnetic card reader
+playerName   -- name of the player that used the card
+cardData     -- data stored on the card
+cardUniqueId -- unique card id
+isCardLocked -- writelock state of card
+side         -- block side of card reader which the player used the card on
+```
 
 ### example script
 ```lua
