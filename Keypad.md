@@ -26,7 +26,9 @@ keypad.setKey(customButtons, customButtonColor)
 ```
 
 ### Events
-    
+
+See OpenComputers wiki for more informations about events => [OpenComputers Event API](https://ocdoc.cil.li/api:event)
+
 ```lua
 event = require("event")
 eventName, address, button, button_label = event.pull("keypad")
