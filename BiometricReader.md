@@ -9,8 +9,8 @@ Sends an computer.signal / event when used by a player, the default event name i
 event = require("event")
 reader = require("component").os_biometric
 
-function onRead(address, uuid)
-   print(uuid .. " entered!")
+function onRead(address, reader_uuid, player_uuid)
+   print(player_uuid .. " entered!")
 end
 
 event.listen("bioReader", onRead)
