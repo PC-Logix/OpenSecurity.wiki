@@ -9,7 +9,7 @@ Sends an computer.signal / event when used by a player, the default event name i
 event = require("event")
 reader = require("component").os_biometric
 
-function onRead(uuid)
+function onRead(address, uuid)
    print(uuid .. " entered!")
 end
 
