@@ -10,7 +10,7 @@
 
 The Wiki content is available ingame through the OpenComputers Manual
 
-## about
-Minecraft Mod that adds various security related blocks which work with OpenComputers
+## About OpenSecurity
+OpenSecurity is a Minecraft Mod that adds various security related blocks which work with OpenComputers.
 
 * OpenComputers Mod is required
