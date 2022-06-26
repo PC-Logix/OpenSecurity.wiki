@@ -14,9 +14,9 @@ rfid = require("component").os_rfidreader
 rfid.scan(optional int:1-64) 
 ```
 If you specify an integer it will scan that area, large areas can cause lag.
-This will queue a signal with the name rfidData 4 parameters will be returned,: uuid, playerName, distance, data.
+This will queue a signal with the name `rfidData` 4 parameters will be returned,: `uuid, playerName, distance, data`.
 It will also return the data in a table.
-The max range is configurable in the mod's config file, though the maximum is 64 blocks even there.
+The max range is configurable in the mod's config file, though the maximum is 64 blocks.
 ### Example Program:
 ```lua
 output = component.os_rfidReader.scan(10)
