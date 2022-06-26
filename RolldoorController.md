@@ -11,12 +11,11 @@ Recipe:
 * 1x Control Unit (CU)
 * 1x Cable
 
-is used to controll [Rolldoor](Rolldoor)
+Is used to control [Rolldoor](Rolldoor)
 
-### notes
-rolldoor controller can be camouflaged by rightclicking it with a valid solid block
-
-color of the rolldoor can be changed by rightclicking the controller with dye
+### Notes
+The rolldoor controller can be camouflaged by right clicking it with a valid solid block
+The color of the rolldoor can be changed by right clicking the controller with any dye
 
 ## Methods
 passwords argument is only required if a password was set
