@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/0y5OZhf.png)
 
-allows you to protect the blocks in an area from getting mined by unauthorized users
+Allows you to protect the blocks in an area from getting mined by unauthorized users.
 
 ### Methods
 ```lua
